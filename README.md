@@ -24,7 +24,7 @@ Get the newest version from **[Releases](https://github.com/mckenziii/KeYZ-VM/re
 ## Linux
 
 ```
-tar -xJf KeYZ-VM-1.1.0-linux-x86_64.tar.xz
+tar -xJf KeYZ-VM-*-linux-x86_64.tar.xz
 bash CbK_Produxtions_KeYZ_VM/CbK_Produxtions_KeYZ_VM_Start.sh
 ```
 
@@ -59,8 +59,14 @@ The Windows version is for people who build KeYZ Home OS on Windows. It needs:
 Without those the window still opens and shows the `.iso` files you added, but no machine
 can start: it tells you what it didn't find. **On any other PC, use the Linux version.**
 
-Unzip it, then double-click `CbK_Produxtions_KeYZ_VM.exe`. On Windows one machine runs at a
-time, and not while a KeYZ Home OS image is being built. Close a machine's window to stop it.
+Unzip it, then double-click `CbK_Produxtions_KeYZ_VM.exe`.
+
+Good to know on Windows:
+
+- Several machines can run at the same time; the list marks them "running". They share WSL's memory, so together they shouldn't ask for more than it has.
+- Close a machine's window to stop it. It can be started again right away.
+- Machines and the KeYZ Home OS image build don't run at the same time. Whichever is turned away says what is in the way.
+- Every machine has a console window next to it. When a start doesn't work, that console stays open and says why.
 
 ## Buttons
 
@@ -70,7 +76,7 @@ time, and not while a KeYZ Home OS image is being built. Close a machine's windo
 | **Start installed system** | Starts what you installed onto that virtual disk. |
 | **Settings...** | Everything about the machine, see below. |
 | **Empty its disk** | Erases that virtual disk. |
-| **Add an .iso...** | Adds any other `.iso` as a machine. The file stays where it is. |
+| **Add an .iso...** | Adds any other `.iso` as a machine. The file stays where it is. An `.iso` that is empty or not complete (a download that was cut off) is refused with a message that says so, here and again when a machine is started from it. |
 | **Remove** | Takes an added `.iso` off the list and deletes its virtual disk. |
 
 ## Settings
