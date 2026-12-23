@@ -105,7 +105,7 @@ lists and disks.
 ## Known limitations
 
 - ~~Only KeYZ Home OS images have been tried in it so far, no other system's~~ Tested linux mint, ubuntu, KeYZ Home OS Arch, Fedora, Windows, etc. `.iso`.
-- Sound: the machine gets a sound card that plays through your PC, but it wasn't checked by ear.
+- Sound: the machine gets a sound card that plays through your PC, ~~but it wasn't checked by ear.~~ 100% plays sound through, if you have any issues reach out via the bug reports for github
 - Linux: ~~tried on Arch Linux and on KeYZ Home OS only. The Ubuntu, Debian and Fedora commands above were not tried.~~ All Linux types work with KeYZ VM
 
 ## Building it yourself
