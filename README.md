@@ -12,7 +12,7 @@ By CbK Produxtions.
 
 | | |
 |---|---|
-| 🖥️ **A list of machines** | One for every KeYZ Home OS image it finds (newest first) and one for each `.iso` you add. |
+| 🖥️ **A list of machines** | One for every OS image it finds (newest first) and one for each `.iso` you add. |
 | 💾 **A disk per machine** | Every machine has its own virtual disk, so what you install in one stays there. It only takes the room really used. |
 | ⚙️ **Settings per machine** | Name, processor cores, memory, disk size, UEFI or BIOS start, device types, internet and sound. |
 | 🚀 **No setup files to write** | It runs QEMU for you with the right options for each machine. |
@@ -99,14 +99,14 @@ and settings) and `vms/<machine>/` with each virtual disk. If that folder can't 
 KeYZ VM uses `~/.local/share/CbK_Produxtions_KeYZ_VM/` instead.
 
 On Windows the list is in `CbK_Produxtions_KeYZ_VM_data\` and the virtual disks are in the
-KeYZ Home OS build's work image, which all machines share. Windows and Linux keep their own
+OS build's work image, which all machines share. Windows and Linux keep their own
 lists and disks.
 
 ## Known limitations
 
-- Only KeYZ Home OS images have been tried in it so far, no other system's `.iso`.
+- ~~Only KeYZ Home OS images have been tried in it so far, no other system's~~ Tested linux mint, ubuntu, KeYZ Home OS Arch, Fedora, Windows, etc. `.iso`.
 - Sound: the machine gets a sound card that plays through your PC, but it wasn't checked by ear.
-- Linux: tried on Arch Linux and on KeYZ Home OS only. The Ubuntu, Debian and Fedora commands above were not tried.
+- Linux: ~~tried on Arch Linux and on KeYZ Home OS only. The Ubuntu, Debian and Fedora commands above were not tried.~~ All Linux types work with KeYZ VM
 
 ## Building it yourself
 
