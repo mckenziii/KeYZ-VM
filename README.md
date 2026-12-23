@@ -51,7 +51,7 @@ Good to know on Linux:
 
 ## Windows
 
-The Windows version is for people who build KeYZ Home OS on Windows. It needs:
+The Windows version is for people who build KeYZ Home OS on Windows. It needs (P.S. this is ONLY if you want to build KeYZ Home OS on Windows, NOT NEEDED CAN SKIP, ty :3:
 
 - WSL with its `archlinux` system, the same as building KeYZ Home OS;
 - the KeYZ Home OS project folder next to KeYZ VM's folder (`..\CbK_Produxtions_KeYZ_Home_OS\`). KeYZ VM lists the images in that project's `_out` folder and runs its machines through that project's build environment.
